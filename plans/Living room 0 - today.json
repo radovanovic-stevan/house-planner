@@ -1,0 +1,556 @@
+{
+  "version": 1,
+  "walls": [
+    {
+      "id": "w_mvm9hyld1tgbj",
+      "a": {
+        "x": -0.125,
+        "y": -0.125
+      },
+      "b": {
+        "x": 4.03,
+        "y": -0.125
+      },
+      "thickness": 0.25,
+      "height": 2.7
+    },
+    {
+      "id": "w_mvm9hyld29pyt",
+      "a": {
+        "x": 9.035,
+        "y": -0.125
+      },
+      "b": {
+        "x": 9.035,
+        "y": 4
+      },
+      "thickness": 0.25,
+      "height": 2.7
+    },
+    {
+      "id": "w_mvm9hyle3zk9k",
+      "a": {
+        "x": 9.035,
+        "y": 8.345
+      },
+      "b": {
+        "x": 5.51,
+        "y": 8.345
+      },
+      "thickness": 0.25,
+      "height": 2.7
+    },
+    {
+      "id": "w_mvm9hyle4i46x",
+      "a": {
+        "x": -0.125,
+        "y": 8.345
+      },
+      "b": {
+        "x": -0.125,
+        "y": -0.125
+      },
+      "thickness": 0.25,
+      "height": 2.7
+    },
+    {
+      "id": "w_mvm9hyle5ouha",
+      "a": {
+        "x": 4.03,
+        "y": -0.125
+      },
+      "b": {
+        "x": 5.51,
+        "y": -0.125
+      },
+      "thickness": 0.25,
+      "height": 2.7
+    },
+    {
+      "id": "w_mvm9hyle6xpd6",
+      "a": {
+        "x": 4.030000000000001,
+        "y": 8.345
+      },
+      "b": {
+        "x": -0.125,
+        "y": 8.345
+      },
+      "thickness": 0.25,
+      "height": 2.7
+    },
+    {
+      "id": "w_mvm9hyle7xc6v",
+      "a": {
+        "x": 4.03,
+        "y": -0.125
+      },
+      "b": {
+        "x": 4.03,
+        "y": 1.795
+      },
+      "thickness": 0.1,
+      "height": 2.7
+    },
+    {
+      "id": "w_mvm9hyle8a7kl",
+      "a": {
+        "x": 5.51,
+        "y": -0.125
+      },
+      "b": {
+        "x": 9.035,
+        "y": -0.125
+      },
+      "thickness": 0.25,
+      "height": 2.7
+    },
+    {
+      "id": "w_mvm9hyle9v3br",
+      "a": {
+        "x": 5.51,
+        "y": 8.345
+      },
+      "b": {
+        "x": 4.030000000000001,
+        "y": 8.345
+      },
+      "thickness": 0.25,
+      "height": 2.7
+    },
+    {
+      "id": "w_mvm9hyleaunhj",
+      "a": {
+        "x": 5.51,
+        "y": -0.125
+      },
+      "b": {
+        "x": 5.51,
+        "y": 2.74
+      },
+      "thickness": 0.1,
+      "height": 2.7
+    },
+    {
+      "id": "w_mvm9hylebg0pf",
+      "a": {
+        "x": 4.03,
+        "y": 2.74
+      },
+      "b": {
+        "x": 4.03,
+        "y": 8.345
+      },
+      "thickness": 0.1,
+      "height": 2.7
+    },
+    {
+      "id": "w_mvm9hylec3isa",
+      "a": {
+        "x": 5.51,
+        "y": 2.74
+      },
+      "b": {
+        "x": 5.51,
+        "y": 4
+      },
+      "thickness": 0.1,
+      "height": 2.7
+    },
+    {
+      "id": "w_mvm9hyledu8t1",
+      "a": {
+        "x": 4.03,
+        "y": 2.74
+      },
+      "b": {
+        "x": 5.51,
+        "y": 2.74
+      },
+      "thickness": 0.1,
+      "height": 2.7
+    },
+    {
+      "id": "w_mvm9hyleeg8vg",
+      "a": {
+        "x": 5.51,
+        "y": 4
+      },
+      "b": {
+        "x": 5.51,
+        "y": 8.345
+      },
+      "thickness": 0.1,
+      "height": 2.7
+    },
+    {
+      "id": "w_mvm9hylef4kjj",
+      "a": {
+        "x": 9.035,
+        "y": 4
+      },
+      "b": {
+        "x": 9.035,
+        "y": 8.345
+      },
+      "thickness": 0.25,
+      "height": 2.7
+    },
+    {
+      "id": "w_mvm9hylegoc5b",
+      "a": {
+        "x": 5.51,
+        "y": 4
+      },
+      "b": {
+        "x": 9.035,
+        "y": 4
+      },
+      "thickness": 0.34,
+      "height": 2.7
+    },
+    {
+      "id": "w_mvm9hylfh8p9i",
+      "a": {
+        "x": 4.03,
+        "y": 1.795
+      },
+      "b": {
+        "x": 4.03,
+        "y": 2.74
+      },
+      "thickness": 0.1,
+      "height": 2.7
+    },
+    {
+      "id": "w_mvm9hylfij2u7",
+      "a": {
+        "x": 4.03,
+        "y": 1.795
+      },
+      "b": {
+        "x": 3.7,
+        "y": 1.795
+      },
+      "thickness": 0.55,
+      "height": 2.7
+    },
+    {
+      "id": "w_mvm9hylgjwl4c",
+      "a": {
+        "x": 6.7299999999999995,
+        "y": 4.19
+      },
+      "b": {
+        "x": 7.1899999999999995,
+        "y": 4.19
+      },
+      "thickness": 0.04,
+      "height": 2.7
+    }
+  ],
+  "openings": [
+    {
+      "id": "o_mvm9hylgky6zb",
+      "wallId": "w_mvm9hyle4i46x",
+      "kind": "window",
+      "offset": 5.025,
+      "width": 1.2,
+      "height": 1.2,
+      "sill": 0.9,
+      "flipHinge": false,
+      "flipSwing": false
+    },
+    {
+      "id": "o_mvm9hylglegzk",
+      "wallId": "w_mvm9hyle6xpd6",
+      "kind": "terraceDoor",
+      "offset": 1.9800000000000013,
+      "width": 0.9,
+      "height": 2.2,
+      "sill": 0,
+      "flipHinge": true,
+      "flipSwing": false
+    },
+    {
+      "id": "o_mvm9hylhm7dcg",
+      "wallId": "w_mvm9hyle6xpd6",
+      "kind": "tallWindow",
+      "offset": 0.9300000000000009,
+      "width": 1.2,
+      "height": 2.2,
+      "sill": 0,
+      "flipHinge": false,
+      "flipSwing": false
+    },
+    {
+      "id": "o_mvm9hylhn38l7",
+      "wallId": "w_mvm9hyle9v3br",
+      "kind": "door",
+      "offset": 0.585,
+      "width": 0.93,
+      "height": 2.1,
+      "sill": 0,
+      "flipHinge": false,
+      "flipSwing": false
+    },
+    {
+      "id": "o_mvm9hylhoogd6",
+      "wallId": "w_mvm9hylebg0pf",
+      "kind": "door",
+      "offset": 3.66,
+      "width": 0.9,
+      "height": 2.1,
+      "sill": 0,
+      "flipHinge": false,
+      "flipSwing": false
+    },
+    {
+      "id": "o_mvm9hylhplkuy",
+      "wallId": "w_mvm9hyledu8t1",
+      "kind": "door",
+      "offset": 0.92,
+      "width": 0.9,
+      "height": 2.1,
+      "sill": 0,
+      "flipHinge": false,
+      "flipSwing": true
+    },
+    {
+      "id": "o_mvm9hylhqypb3",
+      "wallId": "w_mvm9hylec3isa",
+      "kind": "door",
+      "offset": 0.5899999999999999,
+      "width": 0.9,
+      "height": 2.1,
+      "sill": 0,
+      "flipHinge": false,
+      "flipSwing": true
+    },
+    {
+      "id": "o_mvm9hylhrxz35",
+      "wallId": "w_mvm9hyleeg8vg",
+      "kind": "door",
+      "offset": 1.0949999999999998,
+      "width": 0.93,
+      "height": 2.1,
+      "sill": 0,
+      "flipHinge": false,
+      "flipSwing": true
+    },
+    {
+      "id": "o_mvm9hylhsixzu",
+      "wallId": "w_mvm9hyle8a7kl",
+      "kind": "window",
+      "offset": 1.4500000000000002,
+      "width": 1.5,
+      "height": 1.2,
+      "sill": 0.9,
+      "flipHinge": false,
+      "flipSwing": false
+    },
+    {
+      "id": "o_mvm9hylhtmv9j",
+      "wallId": "w_mvm9hyle3zk9k",
+      "kind": "window",
+      "offset": 2.1300000000000003,
+      "width": 1.35,
+      "height": 1.2,
+      "sill": 0.9,
+      "flipHinge": false,
+      "flipSwing": false
+    },
+    {
+      "id": "o_mvm9hylhuopet",
+      "wallId": "w_mvm9hyle5ouha",
+      "kind": "window",
+      "offset": 1.0699999999999994,
+      "width": 0.5,
+      "height": 0.5,
+      "sill": 1.6,
+      "flipHinge": false,
+      "flipSwing": false
+    }
+  ],
+  "furniture": [
+    {
+      "id": "f_living001",
+      "kind": "box",
+      "name": "Oven column",
+      "x": 0.3,
+      "y": 0.31,
+      "width": 0.6,
+      "length": 0.6,
+      "height": 2.2,
+      "elevation": 0,
+      "rotation": 0,
+      "color": "#e9e7e2"
+    },
+    {
+      "id": "f_living002",
+      "kind": "kitchenCounter",
+      "name": "Kitchen counter",
+      "x": 1.975,
+      "y": 0.31,
+      "width": 2.75,
+      "length": 0.6,
+      "height": 0.9,
+      "elevation": 0,
+      "rotation": 0,
+      "color": "#e9e7e2"
+    },
+    {
+      "id": "f_living003",
+      "kind": "fridge",
+      "name": "Fridge column",
+      "x": 3.65,
+      "y": 0.31,
+      "width": 0.6,
+      "length": 0.6,
+      "height": 2.2,
+      "elevation": 0,
+      "rotation": 0,
+      "color": "#e9e7e2"
+    },
+    {
+      "id": "f_living004",
+      "kind": "kitchenCounter",
+      "name": "Peninsula",
+      "x": 0.95,
+      "y": 1.75,
+      "width": 1.9,
+      "length": 0.6,
+      "height": 0.9,
+      "elevation": 0,
+      "rotation": 180,
+      "color": "#b08350"
+    },
+    {
+      "id": "f_living005",
+      "kind": "roundTable",
+      "name": "Round dining table",
+      "x": 1.45,
+      "y": 2.95,
+      "width": 1.2,
+      "length": 1.2,
+      "height": 0.75,
+      "elevation": 0,
+      "rotation": 0,
+      "color": "#d9c7a8"
+    },
+    {
+      "id": "f_living006",
+      "kind": "chair",
+      "name": "Chair N",
+      "x": 1.45,
+      "y": 2.15,
+      "width": 0.55,
+      "length": 0.55,
+      "height": 0.8,
+      "elevation": 0,
+      "rotation": 0,
+      "color": "#d8cdbf"
+    },
+    {
+      "id": "f_living007",
+      "kind": "chair",
+      "name": "Chair S",
+      "x": 1.45,
+      "y": 3.75,
+      "width": 0.55,
+      "length": 0.55,
+      "height": 0.8,
+      "elevation": 0,
+      "rotation": 180,
+      "color": "#d8cdbf"
+    },
+    {
+      "id": "f_living008",
+      "kind": "chair",
+      "name": "Chair W",
+      "x": 0.65,
+      "y": 2.95,
+      "width": 0.55,
+      "length": 0.55,
+      "height": 0.8,
+      "elevation": 0,
+      "rotation": 270,
+      "color": "#d8cdbf"
+    },
+    {
+      "id": "f_living009",
+      "kind": "chair",
+      "name": "Chair E",
+      "x": 2.25,
+      "y": 2.95,
+      "width": 0.55,
+      "length": 0.55,
+      "height": 0.8,
+      "elevation": 0,
+      "rotation": 90,
+      "color": "#d8cdbf"
+    },
+    {
+      "id": "f_living010",
+      "kind": "cornerSofa",
+      "name": "Corner sofa",
+      "x": 1.23,
+      "y": 5.4,
+      "width": 2.9,
+      "length": 2.3,
+      "height": 0.85,
+      "elevation": 0,
+      "rotation": 270,
+      "color": "#cdbfb2"
+    },
+    {
+      "id": "f_living011",
+      "kind": "coffeeTable",
+      "name": "Coffee table",
+      "x": 1.65,
+      "y": 5.1,
+      "width": 1.2,
+      "length": 0.6,
+      "height": 0.42,
+      "elevation": 0,
+      "rotation": 90,
+      "color": "#b08350"
+    },
+    {
+      "id": "f_living012",
+      "kind": "bookshelf",
+      "name": "Tall cabinet",
+      "x": 3.76,
+      "y": 3.03,
+      "width": 0.55,
+      "length": 0.4,
+      "height": 1.6,
+      "elevation": 0,
+      "rotation": 90,
+      "color": "#b08350"
+    },
+    {
+      "id": "f_living013",
+      "kind": "tvUnit",
+      "name": "Sideboard (no TV yet)",
+      "x": 3.76,
+      "y": 4.22,
+      "width": 1.8,
+      "length": 0.42,
+      "height": 0.65,
+      "elevation": 0,
+      "rotation": 90,
+      "color": "#b08350"
+    }
+  ],
+  "areas": [
+    {
+      "id": "a_mvm9hylhvjvir",
+      "kind": "tiles",
+      "x": 0,
+      "y": 0,
+      "width": 3.98,
+      "length": 2.07
+    }
+  ]
+}

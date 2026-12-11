@@ -1,4 +1,4 @@
-import type { Furniture } from './model';
+import { cornerSofaDepth, type Furniture } from './model';
 
 /**
  * Draws a furniture piece's plan symbol (the lines inside its outline), in the piece's own frame:
@@ -43,6 +43,22 @@ export function drawFurnitureSymbol(ctx: CanvasRenderingContext2D, f: Furniture,
       for (let i = 1; i < n; i++) line(-hw + arm + (inner * i) / n, -hl + back, -hw + arm + (inner * i) / n, hl);
       break;
     }
+    case 'cornerSofa': {
+      // backs along the top and the left; the two open ends have arms
+      const d = cornerSofaDepth(f);
+      const arm = Math.min(0.18, d * 0.2);
+      const back = Math.min(0.22, d * 0.25);
+      line(-hw + back, hl, -hw + back, -hl + back, hw, -hl + back);
+      rect(hw - arm, -hl + back, hw, -hl + d, 0.04);
+      rect(-hw + back, hl - arm, -hw + d, hl, 0.04);
+      const top = hw - arm - (-hw + back);
+      const nt = Math.max(1, Math.round(top / 0.75));
+      for (let i = 1; i < nt; i++) line(-hw + back + (top * i) / nt, -hl + back, -hw + back + (top * i) / nt, -hl + d);
+      const side = hl - arm - (-hl + d);
+      const ns = Math.max(1, Math.round(side / 0.75));
+      for (let i = 1; i < ns; i++) line(-hw + back, -hl + d + (side * i) / ns, -hw + d, -hl + d + (side * i) / ns);
+      break;
+    }
     case 'bed': {
       const head = Math.min(0.06, L * 0.05);
       line(-hw, -hl + head, hw, -hl + head);
@@ -66,6 +82,9 @@ export function drawFurnitureSymbol(ctx: CanvasRenderingContext2D, f: Furniture,
     case 'desk':
       rect(-hw + 0.04, -hl + 0.04, hw - 0.04, hl - 0.04);
       if (f.kind === 'desk' && W >= 1) line(hw - Math.min(0.42, W * 0.3), -hl, hw - Math.min(0.42, W * 0.3), hl);
+      break;
+    case 'roundTable':
+      ellipse(0, 0, hw - 0.04, hl - 0.04);
       break;
     case 'coffeeTable':
       rect(-hw + 0.06, -hl + 0.06, hw - 0.06, hl - 0.06, 0.05);
@@ -161,4 +180,21 @@ export function drawFurnitureSymbol(ctx: CanvasRenderingContext2D, f: Furniture,
 }
 
 /** Round pieces get a round outline on the plan. */
-export const isRound = (f: Furniture) => f.kind === 'plant' || f.kind === 'floorLamp';
+export const isRound = (f: Furniture) => f.kind === 'plant' || f.kind === 'floorLamp' || f.kind === 'roundTable';
+
+/** Adds the piece's footprint to the current path, in its own frame (round, L-shaped or a rectangle). */
+export function outlinePath(ctx: CanvasRenderingContext2D, f: Furniture) {
+  const hw = f.width / 2;
+  const hl = f.length / 2;
+  if (isRound(f)) ctx.ellipse(0, 0, hw, hl, 0, 0, Math.PI * 2);
+  else if (f.kind === 'cornerSofa') {
+    const d = cornerSofaDepth(f);
+    ctx.moveTo(-hw, -hl);
+    ctx.lineTo(hw, -hl);
+    ctx.lineTo(hw, -hl + d);
+    ctx.lineTo(-hw + d, -hl + d);
+    ctx.lineTo(-hw + d, hl);
+    ctx.lineTo(-hw, hl);
+    ctx.closePath();
+  } else ctx.rect(-hw, -hl, f.width, f.length);
+}

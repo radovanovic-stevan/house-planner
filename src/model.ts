@@ -51,10 +51,12 @@ export interface Opening {
 /** What a piece of furniture looks like. `box` is a plain block. The front faces local +y on the plan. */
 export type FurnitureKind =
   | 'sofa'
+  | 'cornerSofa'
   | 'armchair'
   | 'bed'
   | 'nightstand'
   | 'diningTable'
+  | 'roundTable'
   | 'coffeeTable'
   | 'chair'
   | 'desk'
@@ -82,10 +84,12 @@ interface FurnitureSpec {
 
 export const FURNITURE: Record<FurnitureKind, FurnitureSpec> = {
   sofa: { label: 'Sofa', width: 2.2, length: 0.9, height: 0.85, color: '#7d8fa6' },
+  cornerSofa: { label: 'Corner sofa', width: 2.8, length: 2.2, height: 0.85, color: '#7d8fa6' },
   armchair: { label: 'Armchair', width: 0.85, length: 0.85, height: 0.85, color: '#9a8478' },
   bed: { label: 'Bed', width: 1.6, length: 2.1, height: 1, color: '#c9d3dc' },
   nightstand: { label: 'Nightstand', width: 0.45, length: 0.4, height: 0.55, color: '#a0785a' },
   diningTable: { label: 'Dining table', width: 1.6, length: 0.9, height: 0.75, color: '#a0785a' },
+  roundTable: { label: 'Round table', width: 1.2, length: 1.2, height: 0.75, color: '#a0785a' },
   coffeeTable: { label: 'Coffee table', width: 1.1, length: 0.6, height: 0.42, color: '#a0785a' },
   chair: { label: 'Chair', width: 0.45, length: 0.5, height: 0.9, color: '#8c6d53' },
   desk: { label: 'Desk', width: 1.4, length: 0.7, height: 0.75, color: '#d8c7aa' },
@@ -114,6 +118,8 @@ export function guessFurnitureKind(name: string): FurnitureKind {
     ['night', 'nightstand'],
     ['bedside', 'nightstand'],
     ['armchair', 'armchair'],
+    ['corner', 'cornerSofa'],
+    ['round', 'roundTable'],
     ['sofa', 'sofa'],
     ['couch', 'sofa'],
     ['bed', 'bed'],
@@ -160,6 +166,9 @@ export interface Furniture {
   rotation: number;
   color: string;
 }
+
+/** Seat depth of each leg of a corner sofa. */
+export const cornerSofaDepth = (f: Pick<Furniture, 'width' | 'length'>) => Math.min(0.95, f.width * 0.45, f.length * 0.45);
 
 /** `tiles` marks a tiled floor inside a room, such as a kitchen; the others are outdoor. */
 export type AreaKind = 'terrace' | 'balcony' | 'tiles';

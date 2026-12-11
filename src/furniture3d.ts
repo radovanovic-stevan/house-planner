@@ -1,5 +1,5 @@
 import * as THREE from 'three';
-import type { Furniture } from './model';
+import { cornerSofaDepth, type Furniture } from './model';
 
 // Builds a 3D model for a piece of furniture at its real size.
 // Local frame: origin at the center of the footprint on the floor, x across the width,
@@ -151,6 +151,57 @@ export function buildFurniture(f: Furniture): THREE.Group {
         b.box(cushionMat, x0, x1, baseTop, seatTop, -hl + back + backCushion, hl - 0.02);
         if (backCushion) b.box(cushionMat, x0, x1, baseTop, H - 0.04, -hl + back, -hl + back + backCushion);
       }
+      break;
+    }
+
+    case 'cornerSofa': {
+      // an L: backs along the back (-z) and the left (-x), arms at the two open ends
+      const d = cornerSofaDepth(f);
+      const leg = Math.min(0.08, H * 0.1);
+      const arm = Math.min(0.18, d * 0.2);
+      const back = Math.min(0.22, d * 0.25);
+      const seatTop = Math.min(0.45, H * 0.55);
+      const cushion = Math.min(0.14, seatTop * 0.35);
+      const baseTop = seatTop - cushion;
+      const armTop = seatTop + (H - seatTop) * 0.45;
+      const cushionMat = b.mat(lighten(f.color, 0.08));
+      const legMat = b.mat(C.darkWood);
+      for (const [x, z] of [[-hw + 0.06, -hl + 0.06], [hw - 0.06, -hl + 0.06], [hw - 0.06, -hl + d - 0.06], [-hw + d - 0.06, -hl + d - 0.06], [-hw + d - 0.06, hl - 0.06], [-hw + 0.06, hl - 0.06]])
+        b.box(legMat, x - 0.025, x + 0.025, 0, leg, z - 0.025, z + 0.025);
+      b.box(main, -hw, hw, leg, baseTop, -hl, -hl + d);
+      b.box(main, -hw, -hw + d, leg, baseTop, -hl + d, hl);
+      b.box(main, -hw, hw, baseTop, H, -hl, -hl + back);
+      b.box(main, -hw, -hw + back, baseTop, H, -hl + back, hl);
+      b.box(main, hw - arm, hw, baseTop, armTop, -hl + back, -hl + d);
+      b.box(main, -hw + back, -hw + d, baseTop, armTop, hl - arm, hl);
+      const bc = Math.min(0.16, (d - back) * 0.25);
+      // seats along the back run from the left back to the right arm (they include the corner)
+      const top = hw - arm - (-hw + back);
+      const nt = Math.max(1, Math.round(top / 0.75));
+      for (let i = 0; i < nt; i++) {
+        const x0 = -hw + back + (top * i) / nt + 0.005;
+        const x1 = -hw + back + (top * (i + 1)) / nt - 0.005;
+        b.box(cushionMat, x0, x1, baseTop, seatTop, -hl + back, -hl + d - 0.02);
+        b.box(cushionMat, Math.max(x0, -hw + back + bc), x1, baseTop, H - 0.04, -hl + back, -hl + back + bc);
+      }
+      const side = hl - arm - (-hl + d);
+      const ns = Math.max(1, Math.round(side / 0.75));
+      for (let i = 0; i < ns; i++) {
+        const z0 = -hl + d + (side * i) / ns + 0.005;
+        const z1 = -hl + d + (side * (i + 1)) / ns - 0.005;
+        b.box(cushionMat, -hw + back, -hw + d - 0.02, baseTop, seatTop, z0, z1);
+        b.box(cushionMat, -hw + back, -hw + back + bc, baseTop, H - 0.04, z0, z1);
+      }
+      b.box(cushionMat, -hw + back, -hw + back + bc, baseTop, H - 0.04, -hl + back + bc, -hl + d);
+      break;
+    }
+
+    case 'roundTable': {
+      const top = Math.min(0.04, H * 0.15);
+      const legMat = b.mat(shade(f.color, 0.75));
+      b.cyl(main, 0.5, 0.5, H - top, H, 0, 0, W, L);
+      b.cyl(legMat, 0.05, 0.05, 0.03, H - top);
+      b.cyl(legMat, 0.5, 0.5, 0, 0.03, 0, 0, Math.min(0.55, W * 0.45), Math.min(0.55, L * 0.45));
       break;
     }
 

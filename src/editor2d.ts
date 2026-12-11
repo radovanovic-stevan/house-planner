@@ -15,7 +15,7 @@ import {
   wallLength,
 } from './geometry';
 import { READ_ONLY } from './env';
-import { drawFurnitureSymbol, isRound } from './furniture2d';
+import { drawFurnitureSymbol, outlinePath } from './furniture2d';
 import { AREA_LABELS, DEFAULTS, FURNITURE, isDoor, isOutdoor, newFurniture, newId, OPENING_KINDS, type Area, type Furniture, type Opening, type OpeningKind, type Vec2, type Wall } from './model';
 import {
   addWall,
@@ -1034,8 +1034,7 @@ export class Editor2D {
       ctx.rotate((f.rotation * Math.PI) / 180);
       ctx.scale(this.zoom, this.zoom);
       ctx.beginPath();
-      if (isRound(f)) ctx.ellipse(0, 0, f.width / 2, f.length / 2, 0, 0, Math.PI * 2);
-      else ctx.rect(-f.width / 2, -f.length / 2, f.width, f.length);
+      outlinePath(ctx, f);
       ctx.globalAlpha = f.kind === 'box' ? 0.55 : 0.4;
       ctx.fillStyle = f.color;
       ctx.fill();
